@@ -1,0 +1,17 @@
+{
+  "name": "projektde",
+  "version": "1.0.0",
+  "description": "Cloudflare Pages static site deployment",
+  "scripts": {
+    "build": "echo 'Static site ready'",
+    "dev": "wrangler pages dev .",
+    "deploy": "wrangler pages deploy ."
+  },
+  "keywords": [
+    "cloudflare",
+    "pages",
+    "static"
+  ],
+  "author": "",
+  "license": "MIT"
+}
