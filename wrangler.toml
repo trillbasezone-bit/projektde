@@ -1,13 +1,3 @@
 name = "projektde"
 compatibility_date = "2024-01-01"
-type = "javascript"
-
-# Pages configuration - CRITICAL: Don't use root directory
 pages_build_output_dir = "."
-
-# Exclude node_modules from deployment
-# Only deploy HTML, CSS, JS, and assets
-[env.production]
-routes = [
-  { pattern = "*/*" }
-]
